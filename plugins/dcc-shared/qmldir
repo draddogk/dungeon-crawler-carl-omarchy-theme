@@ -1,0 +1,2 @@
+module DccShared
+DccCursorSurface 1.0 DccCursorSurface.qml

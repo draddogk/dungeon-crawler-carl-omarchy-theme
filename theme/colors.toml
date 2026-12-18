@@ -1,0 +1,45 @@
+# DCC Dark — Dungeon Crawler Carl inspired Omarchy palette
+# Obsidian dungeon stone / loot orange / royal magenta / mana violet.
+
+mode = "dark"
+
+accent = "#FF8A24"
+selection = "#4A263D"
+muted = "#887B91"
+
+background = "#100D16"
+dark_background = "#09070D"
+darker_background = "#050409"
+lighter_background = "#241A30"
+
+foreground = "#EEE7F2"
+dark_foreground = "#A99EAF"
+light_foreground = "#F6F0F8"
+bright_foreground = "#FFFFFF"
+
+red = "#D9364F"
+yellow = "#F6C45B"
+orange = "#FF8A24"
+green = "#A9D66F"
+cyan = "#67D4D0"
+blue = "#7778D8"
+magenta = "#D45BC7"
+brown = "#986348"
+
+# Full ANSI palette
+color0 = "#100D16"
+color1 = "#D9364F"
+color2 = "#A9D66F"
+color3 = "#F6C45B"
+color4 = "#7778D8"
+color5 = "#B86BE0"
+color6 = "#67D4D0"
+color7 = "#EEE7F2"
+color8 = "#655B6E"
+color9 = "#FF6478"
+color10 = "#C5F28B"
+color11 = "#FFDA7C"
+color12 = "#9C9BFF"
+color13 = "#E58AF0"
+color14 = "#91F0EA"
+color15 = "#FFFFFF"

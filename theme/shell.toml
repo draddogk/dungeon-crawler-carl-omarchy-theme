@@ -1,0 +1,161 @@
+# DCC Dark — Omarchy 4.x native Quickshell surfaces
+# Princess Donut's royal-gold focus against obsidian dungeon stone.
+
+[bar]
+background = "#09070D"
+background-alpha = 0.92
+text = "#EEE7F2"
+active = "#FFB15C"
+scale-with-font = true
+size-horizontal = 28
+size-vertical = 30
+
+[hyprland]
+active-border = "rgba(ff8a24ee) rgba(7778d8ee) 45deg"
+active-border-foreground = "#FFB15C"
+
+[controls]
+normal-color = "#C8BDCF"
+normal-fill-alpha = 0.04
+normal-border = "#887B91"
+normal-border-width = 1
+normal-border-alpha = 0.30
+
+hover-cursor-color = "#FFB15C"
+hover-cursor-fill-alpha = 0.12
+hover-cursor-border = "#FF8A24"
+hover-cursor-border-width = 1
+hover-cursor-border-alpha = 0.70
+
+focus-color = "#FFF0D8"
+focus-fill-alpha = 0.14
+focus-border = "#FFB15C"
+focus-border-width = 1
+focus-border-alpha = 0.90
+
+selected-color = "#FFF0D8"
+selected-fill-alpha = 0.18
+selected-border = "#FF8A24"
+selected-border-width = 1
+selected-border-alpha = 0.72
+
+pressed-color = "#D45BC7"
+pressed-fill-alpha = 0.22
+
+selection-color = "#FFB15C"
+selection-fill-alpha = 0.28
+
+[spacing]
+scale = 1.0
+scale-with-font = true
+xs = 3
+md = 5
+control-padding-y = 6
+panel-padding = 12
+
+[font]
+base-size = 12
+caption = 10
+body-small = 11
+body = 12
+subtitle = 13
+title = 15
+heading = 17
+display = 25
+display-large = 30
+icon-small = 11
+icon = 14
+icon-large = 19
+
+[popups]
+background = "#100D16"
+background-alpha = 0.97
+text = "#EEE7F2"
+border = "rgba(ff8a24ee) rgba(11978d8ee) 45deg"
+border-alpha = 0.95
+border-width = 2
+
+[tooltip]
+background = "#09070D"
+background-alpha = 0.98
+text = "#EEE7F2"
+border = "#887B91"
+border-alpha = 0.82
+border-width = 1
+
+[notifications]
+background = "#100D16"
+background-alpha = 0.97
+text = "#EEE7F2"
+border = "#FF8A24"
+border-alpha = 0.95
+border-width = 2
+countdown = "#FFB15C"
+
+[launcher]
+background = "#09070D"
+background-alpha = 0.98
+text = "#E8DDEC"
+border = "rgba(ff8a24ee) rgba(d45bc7ee) 45deg"
+border-alpha = 1.0
+border-width = 2
+scrim = "#050409"
+scrim-alpha = 0.68
+selected-background = "#4A263D"
+selected-background-alpha = 0.92
+selected-text = "#FFF0D8"
+selected-border = "#FFB15C"
+selected-border-alpha = 0.95
+selected-border-width = 2
+
+[menu]
+background = "#100D16"
+background-alpha = 0.96
+text = "#EEE7F2"
+border = "#887B91"
+border-alpha = 0.60
+border-width = 1
+scrim = "#050409"
+scrim-alpha = 0.54
+selected-background = "#45243A"
+selected-background-alpha = 0.88
+selected-text = "#FFF0D8"
+selected-border = "#FF8A24"
+selected-border-alpha = 0.85
+selected-border-width = 2
+
+[polkit]
+background = "#100D16"
+background-alpha = 0.97
+text = "#EEE7F2"
+text-error = "#FF6478"
+border = "hyprland.active-border"
+border-error = "#D9364F"
+border-alpha = 1.0
+border-width = 2
+scrim = "#050409"
+scrim-alpha = 0.62
+accent = "#FF8A24"
+
+[lock]
+background = "#09070D"
+background-alpha = 1.0
+text = "#EEE7F2"
+placeholder = "#A99EAFB3"
+text-error = "#FF6478"
+border = "hyprland.active-border"
+border-active = "#FFB15C"
+border-error = "#D9364F"
+border-alpha = 1.0
+border-width = 2
+selection = "#FF8A24"
+selection-alpha = 0.42
+
+[image-picker]
+scrim = "#050409"
+scrim-alpha = 0.64
+text = "#EEE7F2"
+selected-border = "#FFB15C"
+selected-border-alpha = 1.0
+unselected-border = "#887B91"
+unselected-border-alpha = 0.65
