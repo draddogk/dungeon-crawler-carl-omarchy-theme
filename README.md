@@ -27,13 +27,12 @@ To undo: switch to the previous theme from Omarchy's theme picker, then run:
 
 The uninstaller refuses to remove active, locally edited, or unmanaged files.
 
-## One-line GitHub install after release
+## Install from GitHub
 
-After the prerelease is published, replace OWNER with the account that owns the
-repo. If the tag is not published yet, use the downloaded ZIP instead. This command leaves the checkout for review or undo.
+Download the ZIP and checksum from the [v0.1.0-rc.1 prerelease](https://github.com/draddogk/dungeon-crawler-carl-omarchy-theme/releases/tag/v0.1.0-rc.1), or clone the tagged source below. This command leaves the checkout for review or undo.
 It does not pipe a script from a moving branch into the shell. This one-liner installs the palette only; plugin activation remains opt-in by design.
 
-    git clone --depth 1 --branch v0.1.0-rc.1 https://github.com/OWNER/dungeon-crawler-carl-omarchy.git && bash dungeon-crawler-carl-omarchy/install.sh
+    git clone --depth 1 --branch v0.1.0-rc.1 https://github.com/draddogk/dungeon-crawler-carl-omarchy-theme.git && bash dungeon-crawler-carl-omarchy-theme/install.sh
 
 ## Try all ten widgets on a clean Omarchy 4.6.1 test account
 
